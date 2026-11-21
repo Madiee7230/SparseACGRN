@@ -1,6 +1,7 @@
 import torch
 from pyrosm import OSM
 import math
+import pandas as pd
 
 def load_location_features(df, pbf_path, radius_m):
     # df has columns lat, lon
@@ -9,7 +10,12 @@ def load_location_features(df, pbf_path, radius_m):
 
     features = []
     local_area_km2 = (2 * radius_m / 1000) ** 2    # square currently (because graph_from_point returns square graph)
+
+    iteration = 0
     for _, row in df.iterrows():
+        print(f'working on sensor {iteration}/{len(df)}')
+        iteration = iteration + 1
+
         lat, lon = row['lat'], row['lon']
         utm_zone = int(math.floor((lon + 180) / 6) + 1)
         epsg_code = f'326{utm_zone}' if lat >= 0 else f'327{utm_zone}'
@@ -28,8 +34,11 @@ def load_location_features(df, pbf_path, radius_m):
     return feature_tensor
 
 
-# # Example Usage
-# features = load_location_features(lat_lon_dataframe, './california.osm.pbf', 500)
-# torch.save(features, 'some_path_to_give_to_SparseAGCRN')
+# Note that the osm.pbf data can be downloaded from https://download.geofabrik.de/
+if __name__ == "__main__":
+    sensor_location_filepath = r"datasets\largest\ca_8600\raw\sensor_locations.csv"
+    map_data_filepath = r"mapData\california-261108.osm.pbf"
 
-# # Note that the osm.pbf data can be downloaded from https://download.geofabrik.de/
+    lat_lon_dataframe = pd.read_csv(sensor_location_filepath)
+    features = load_location_features(lat_lon_dataframe, map_data_filepath, 500)
+    torch.save(features, 'california_feature_matrix.pt')
