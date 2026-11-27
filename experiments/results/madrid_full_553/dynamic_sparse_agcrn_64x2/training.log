@@ -1,0 +1,132 @@
+GPU: NVIDIA GeForce RTX 4060
+Epoch 01 | Train loss: 0.2540 | Val MAE: 67.24 | Val RMSE: 125.42
+Best model saved! Validation MAE: 67.24
+Epoch 02 | Train loss: 0.1427 | Val MAE: 57.97 | Val RMSE: 107.45
+Best model saved! Validation MAE: 57.97
+Epoch 03 | Train loss: 0.1219 | Val MAE: 52.63 | Val RMSE: 99.20
+Best model saved! Validation MAE: 52.63
+Epoch 04 | Train loss: 0.1135 | Val MAE: 48.47 | Val RMSE: 94.10
+Best model saved! Validation MAE: 48.47
+Epoch 05 | Train loss: 0.1068 | Val MAE: 47.69 | Val RMSE: 92.66
+Best model saved! Validation MAE: 47.69
+Epoch 06 | Train loss: 0.1030 | Val MAE: 48.70 | Val RMSE: 92.23
+Epoch 07 | Train loss: 0.0999 | Val MAE: 45.40 | Val RMSE: 89.80
+Best model saved! Validation MAE: 45.40
+Epoch 08 | Train loss: 0.0967 | Val MAE: 44.13 | Val RMSE: 87.80
+Best model saved! Validation MAE: 44.13
+Epoch 09 | Train loss: 0.0945 | Val MAE: 43.35 | Val RMSE: 86.75
+Best model saved! Validation MAE: 43.35
+Epoch 10 | Train loss: 0.0934 | Val MAE: 43.61 | Val RMSE: 86.74
+Epoch 11 | Train loss: 0.0918 | Val MAE: 43.71 | Val RMSE: 86.99
+Epoch 12 | Train loss: 0.0905 | Val MAE: 43.11 | Val RMSE: 85.72
+Best model saved! Validation MAE: 43.11
+Epoch 13 | Train loss: 0.0890 | Val MAE: 41.95 | Val RMSE: 83.94
+Best model saved! Validation MAE: 41.95
+Epoch 14 | Train loss: 0.0875 | Val MAE: 42.80 | Val RMSE: 85.03
+Epoch 15 | Train loss: 0.0859 | Val MAE: 40.90 | Val RMSE: 82.23
+Best model saved! Validation MAE: 40.90
+Epoch 16 | Train loss: 0.0858 | Val MAE: 41.39 | Val RMSE: 82.88
+Epoch 17 | Train loss: 0.0850 | Val MAE: 40.65 | Val RMSE: 82.22
+Best model saved! Validation MAE: 40.65
+Epoch 18 | Train loss: 0.0837 | Val MAE: 41.64 | Val RMSE: 83.37
+Epoch 19 | Train loss: 0.0836 | Val MAE: 40.16 | Val RMSE: 81.66
+Best model saved! Validation MAE: 40.16
+Epoch 20 | Train loss: 0.0827 | Val MAE: 39.94 | Val RMSE: 81.66
+Best model saved! Validation MAE: 39.94
+Epoch 21 | Train loss: 0.0816 | Val MAE: 40.43 | Val RMSE: 81.52
+Epoch 22 | Train loss: 0.0810 | Val MAE: 39.42 | Val RMSE: 81.00
+Best model saved! Validation MAE: 39.42
+Epoch 23 | Train loss: 0.0803 | Val MAE: 39.76 | Val RMSE: 82.09
+Epoch 24 | Train loss: 0.0809 | Val MAE: 38.79 | Val RMSE: 80.02
+Best model saved! Validation MAE: 38.79
+Epoch 25 | Train loss: 0.0792 | Val MAE: 38.58 | Val RMSE: 79.39
+Best model saved! Validation MAE: 38.58
+Epoch 26 | Train loss: 0.0789 | Val MAE: 39.65 | Val RMSE: 80.89
+Epoch 27 | Train loss: 0.0785 | Val MAE: 38.66 | Val RMSE: 79.57
+Epoch 28 | Train loss: 0.0781 | Val MAE: 38.61 | Val RMSE: 78.91
+Epoch 29 | Train loss: 0.0775 | Val MAE: 38.76 | Val RMSE: 80.46
+Epoch 30 | Train loss: 0.0779 | Val MAE: 38.33 | Val RMSE: 78.99
+Best model saved! Validation MAE: 38.33
+Epoch 31 | Train loss: 0.0773 | Val MAE: 38.95 | Val RMSE: 80.08
+Epoch 32 | Train loss: 0.0766 | Val MAE: 41.27 | Val RMSE: 82.34
+Epoch 33 | Train loss: 0.0762 | Val MAE: 37.87 | Val RMSE: 78.75
+Best model saved! Validation MAE: 37.87
+Epoch 34 | Train loss: 0.0758 | Val MAE: 39.09 | Val RMSE: 80.02
+Epoch 35 | Train loss: 0.0757 | Val MAE: 37.88 | Val RMSE: 78.96
+Epoch 36 | Train loss: 0.0754 | Val MAE: 38.75 | Val RMSE: 79.55
+Epoch 37 | Train loss: 0.0748 | Val MAE: 38.23 | Val RMSE: 79.53
+Epoch 38 | Train loss: 0.0746 | Val MAE: 37.38 | Val RMSE: 78.02
+Best model saved! Validation MAE: 37.38
+Epoch 39 | Train loss: 0.0743 | Val MAE: 37.86 | Val RMSE: 79.23
+Epoch 40 | Train loss: 0.0740 | Val MAE: 37.42 | Val RMSE: 78.03
+Epoch 41 | Train loss: 0.0737 | Val MAE: 37.71 | Val RMSE: 79.01
+Epoch 42 | Train loss: 0.0733 | Val MAE: 37.50 | Val RMSE: 78.55
+Epoch 43 | Train loss: 0.0732 | Val MAE: 37.25 | Val RMSE: 78.37
+Best model saved! Validation MAE: 37.25
+Epoch 44 | Train loss: 0.0733 | Val MAE: 37.66 | Val RMSE: 78.67
+Epoch 45 | Train loss: 0.0748 | Val MAE: 37.95 | Val RMSE: 78.85
+Epoch 46 | Train loss: 0.0728 | Val MAE: 37.37 | Val RMSE: 78.47
+Epoch 47 | Train loss: 0.0721 | Val MAE: 37.53 | Val RMSE: 78.61
+Epoch 48 | Train loss: 0.0719 | Val MAE: 37.86 | Val RMSE: 79.79
+Epoch 49 | Train loss: 0.0718 | Val MAE: 37.84 | Val RMSE: 79.03
+Epoch 50 | Train loss: 0.0719 | Val MAE: 37.71 | Val RMSE: 78.38
+Epoch 51 | Train loss: 0.0716 | Val MAE: 37.56 | Val RMSE: 79.28
+Epoch 52 | Train loss: 0.0718 | Val MAE: 37.30 | Val RMSE: 78.83
+Epoch 53 | Train loss: 0.0710 | Val MAE: 36.92 | Val RMSE: 77.88
+Best model saved! Validation MAE: 36.92
+Epoch 54 | Train loss: 0.0712 | Val MAE: 37.37 | Val RMSE: 79.22
+Epoch 55 | Train loss: 0.0709 | Val MAE: 37.78 | Val RMSE: 79.58
+Epoch 56 | Train loss: 0.0708 | Val MAE: 37.83 | Val RMSE: 79.28
+Epoch 57 | Train loss: 0.0704 | Val MAE: 37.15 | Val RMSE: 78.35
+Epoch 58 | Train loss: 0.0707 | Val MAE: 37.19 | Val RMSE: 78.55
+Epoch 59 | Train loss: 0.0705 | Val MAE: 37.10 | Val RMSE: 77.88
+Epoch 60 | Train loss: 0.0699 | Val MAE: 37.03 | Val RMSE: 78.11
+Epoch 61 | Train loss: 0.0699 | Val MAE: 36.78 | Val RMSE: 77.94
+Best model saved! Validation MAE: 36.78
+Epoch 62 | Train loss: 0.0696 | Val MAE: 37.25 | Val RMSE: 78.40
+Epoch 63 | Train loss: 0.0697 | Val MAE: 37.09 | Val RMSE: 78.82
+Epoch 64 | Train loss: 0.0695 | Val MAE: 36.87 | Val RMSE: 78.27
+Epoch 65 | Train loss: 0.0692 | Val MAE: 36.63 | Val RMSE: 78.00
+Best model saved! Validation MAE: 36.63
+Epoch 66 | Train loss: 0.0693 | Val MAE: 37.24 | Val RMSE: 78.23
+Epoch 67 | Train loss: 0.0690 | Val MAE: 37.47 | Val RMSE: 78.71
+Epoch 68 | Train loss: 0.0690 | Val MAE: 37.37 | Val RMSE: 79.05
+Epoch 69 | Train loss: 0.0690 | Val MAE: 36.70 | Val RMSE: 78.01
+Epoch 70 | Train loss: 0.0686 | Val MAE: 37.00 | Val RMSE: 78.01
+Epoch 71 | Train loss: 0.0686 | Val MAE: 36.92 | Val RMSE: 77.86
+Epoch 72 | Train loss: 0.0685 | Val MAE: 37.11 | Val RMSE: 78.71
+Epoch 73 | Train loss: 0.0692 | Val MAE: 37.12 | Val RMSE: 78.73
+Epoch 74 | Train loss: 0.0682 | Val MAE: 36.57 | Val RMSE: 78.00
+Best model saved! Validation MAE: 36.57
+Epoch 75 | Train loss: 0.0681 | Val MAE: 37.13 | Val RMSE: 78.63
+Epoch 76 | Train loss: 0.0679 | Val MAE: 37.06 | Val RMSE: 78.91
+Epoch 77 | Train loss: 0.0679 | Val MAE: 37.15 | Val RMSE: 78.66
+Epoch 78 | Train loss: 0.0678 | Val MAE: 37.39 | Val RMSE: 78.42
+Epoch 79 | Train loss: 0.0680 | Val MAE: 36.69 | Val RMSE: 78.12
+Epoch 80 | Train loss: 0.0676 | Val MAE: 37.06 | Val RMSE: 78.20
+Epoch 81 | Train loss: 0.0679 | Val MAE: 36.56 | Val RMSE: 77.71
+Best model saved! Validation MAE: 36.56
+Epoch 82 | Train loss: 0.0674 | Val MAE: 36.88 | Val RMSE: 78.41
+Epoch 83 | Train loss: 0.0673 | Val MAE: 36.99 | Val RMSE: 78.13
+Epoch 84 | Train loss: 0.0671 | Val MAE: 37.09 | Val RMSE: 78.57
+Epoch 85 | Train loss: 0.0673 | Val MAE: 37.27 | Val RMSE: 79.27
+Epoch 86 | Train loss: 0.0672 | Val MAE: 37.08 | Val RMSE: 78.55
+Epoch 87 | Train loss: 0.0670 | Val MAE: 36.70 | Val RMSE: 77.98
+Epoch 88 | Train loss: 0.0669 | Val MAE: 36.94 | Val RMSE: 78.36
+Epoch 89 | Train loss: 0.0668 | Val MAE: 37.01 | Val RMSE: 78.28
+Epoch 90 | Train loss: 0.0667 | Val MAE: 36.63 | Val RMSE: 78.34
+Epoch 91 | Train loss: 0.0667 | Val MAE: 36.83 | Val RMSE: 78.09
+Epoch 92 | Train loss: 0.0667 | Val MAE: 37.06 | Val RMSE: 78.43
+Epoch 93 | Train loss: 0.0664 | Val MAE: 36.93 | Val RMSE: 78.68
+Epoch 94 | Train loss: 0.0667 | Val MAE: 37.08 | Val RMSE: 78.49
+Epoch 95 | Train loss: 0.0664 | Val MAE: 37.03 | Val RMSE: 78.82
+Epoch 96 | Train loss: 0.0665 | Val MAE: 36.78 | Val RMSE: 78.09
+Epoch 97 | Train loss: 0.0660 | Val MAE: 36.63 | Val RMSE: 77.77
+Epoch 98 | Train loss: 0.0661 | Val MAE: 36.64 | Val RMSE: 78.18
+Epoch 99 | Train loss: 0.0661 | Val MAE: 36.70 | Val RMSE: 78.10
+Epoch 100 | Train loss: 0.0668 | Val MAE: 37.25 | Val RMSE: 78.63
+
+=== TEST RESULTS ===
+MAE: 38.68
+RMSE: 80.36
+Model saved to: /data/s4198344/urban_computing/SparseACGRN/experiments/results/madrid_full_553/dynamic_sparse_agcrn_64x2

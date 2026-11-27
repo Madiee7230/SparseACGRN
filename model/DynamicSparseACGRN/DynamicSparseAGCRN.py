@@ -1,7 +1,9 @@
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from model.FeatureSparseAGCRN.SparseAGCRN import SparseAVWDCRNN
+# from model.FeatureSparseAGCRN.SparseAGCRN import SparseAVWDCRNN
+from model.FeatureSparseAGCRN.FeatureSparseAGCRN import SparseAVWDCRNN
+# --------------------------------------------------
 
 
 class DynamicSparseAGCRN(nn.Module):
@@ -14,8 +16,12 @@ class DynamicSparseAGCRN(nn.Module):
         self.horizon = args.horizon
         self.num_layers = args.num_layers
 
-        # NEW
-        self.limiting_ks = nn.Parameter(torch.randn(args.location_feature_size))
+        # Original code:
+        # self.limiting_ks = nn.Parameter(torch.randn(args.location_feature_size))
+
+        # Learn one sparsity value per sensor, with the right shape for broadcasting.
+        self.limiting_ks = nn.Parameter(torch.randn(self.num_node, 1))
+        # --------------------------------------------------
 
         self.default_graph = args.default_graph
         self.node_embeddings = nn.Parameter(torch.randn(self.num_node, args.embed_dim), requires_grad=True)
@@ -31,8 +37,13 @@ class DynamicSparseAGCRN(nn.Module):
         #target: B, T_2, N, D
         #supports = F.softmax(F.relu(torch.mm(self.nodevec1, self.nodevec1.transpose(0,1))), dim=1)
 
-        # NEW
-        limiting_ks = F.ReLu(self.limiting_ks) + 0.001
+        # Original code:
+        # limiting_ks = F.ReLu(self.limiting_ks) + 0.001
+
+        # SparseAGCN already uses softplus to keep these values positive.
+        # Pass the raw parameters so every sensor can learn properly.
+        limiting_ks = self.limiting_ks
+        # --------------------------------------------------
 
         init_state = self.encoder.init_hidden(source.shape[0])
         output, _ = self.encoder(source, init_state, self.node_embeddings, limiting_ks)      #B, T, N, hidden
