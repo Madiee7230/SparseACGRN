@@ -18,15 +18,8 @@ class SparseAVWGCN(nn.Module):
 
         # NEW
         logits = F.relu(torch.mm(node_embeddings, node_embeddings.transpose(0, 1)))
-        # Original code:
-        # supports = entmax15(logits / limiting_ks, dim=-1)
-
-        # Changed this because limiting_ks could be zero or negative.
-        # Softplus keeps the values positive so the division stays safe.
         safe_ks = F.softplus(limiting_ks) + 1e-4
         supports = entmax15(logits / safe_ks, dim=-1)
-
-        # --------------------------------------------------
 
         support_set = [torch.eye(node_num).to(supports.device), supports]
         #default cheb_k = 3

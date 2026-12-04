@@ -51,51 +51,24 @@ class FeatureSparseAGCRN(nn.Module):
         self.horizon = args.horizon
         self.num_layers = args.num_layers
 
-        # Original code:
-        # self.node_location_features = torch.load(args.node_location_feature_path)
-
-        # Changed this so the features move to the GPU with the model.
-        # Also normalized them since the two features have different scales.
         location_features = torch.load(
             args.node_location_feature_path,
             map_location="cpu",
             weights_only=True
         ).float()
-
-        if location_features.ndim != 2 or location_features.shape[0] != self.num_node:
-            raise ValueError("Location features do not match the sensors")
-
-        if not torch.isfinite(location_features).all():
-            raise ValueError("Invalid location features")
-
         feature_mean = location_features.mean(dim=0, keepdim=True)
         feature_std = location_features.std(
             dim=0, keepdim=True, unbiased=False
         ).clamp_min(1e-6)
-
-        location_features = (location_features - feature_mean) / feature_std
-
-        self.register_buffer("node_location_features", location_features)
+        normalized_location_features = (location_features - feature_mean) / feature_std
+        self.register_buffer("node_location_features", normalized_location_features)
         self.nlf_dim = self.node_location_features.shape[1]
 
-        # --------------------------------------------------
         self.limiting_k_mlp = nn.Sequential(
-            # Original code:
-            # nn.Linear(self.nlf_dim, self.nlf_dim / 2),
-
-            # Changed / to // because Linear needs an integer size.
             nn.Linear(self.nlf_dim, self.nlf_dim // 2),
-
             nn.ReLU(),
-
-            # Original code:
-            # nn.Linear(self.nlf_dim / 2, 1)
-
-            # Same fix here so the layer sizes match.
             nn.Linear(self.nlf_dim // 2, 1)
         )
-
-        # --------------------------------------------------
 
         self.default_graph = args.default_graph
         self.node_embeddings = nn.Parameter(torch.randn(self.num_node, args.embed_dim), requires_grad=True)

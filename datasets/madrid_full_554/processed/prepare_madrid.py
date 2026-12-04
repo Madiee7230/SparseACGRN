@@ -42,7 +42,6 @@ traffic = (traffic - mean) / std
 
 # Save files
 np.save(save_dir / "traffic_normalized.npy", traffic)
-np.save(save_dir / "sensor_ids.npy", sensor_ids)
 np.savez(save_dir / "split_indices.npz",
          train=train, val=val, test=test)
 
