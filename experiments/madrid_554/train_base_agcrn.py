@@ -6,8 +6,8 @@ from pathlib import Path
 from types import SimpleNamespace
 from torch.utils.data import DataLoader
 
-from experiments.madrid.full_554.madrid_loader import MadridDataset
-from model.FixedSparseAGCRN.FixedSparseAGCRN import FixedSparseAGCRN
+from experiments.madrid_554.madrid_loader import MadridDataset
+from model.BaseAGCRN.BaseAGCRN import BaseAGCRN
 
 torch.manual_seed(42)
 torch.set_num_threads(4)
@@ -16,7 +16,7 @@ if not torch.cuda.is_available():
     raise RuntimeError("GPU not available")
 
 device = torch.device("cuda")
-save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/fixed_sparse_agcrn_k20_64x2"
+save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/base_agcrn_64x2"
 save_dir.mkdir(parents=True, exist_ok=True)
 
 data_dir = Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/processed"
@@ -42,11 +42,10 @@ args = SimpleNamespace(
     num_layers=2,
     default_graph=False,
     embed_dim=10,
-    cheb_k=2,
-    limiting_k=20
+    cheb_k=2
 )
 
-model = FixedSparseAGCRN(args)
+model = BaseAGCRN(args)
 
 for p in model.parameters():
     if p.dim() > 1:

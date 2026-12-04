@@ -6,11 +6,8 @@ from pathlib import Path
 from types import SimpleNamespace
 from torch.utils.data import DataLoader
 
-from experiments.madrid.full_554.madrid_loader import MadridDataset
-# from model.FeatureSparseAGCRN.FeatureSparseAGCRN import FeatureSparseAGCRN
-# Use the independent model with stronger sparsity.
-from model.FeatureSparseAGCRN_Scale05.FeatureSparseAGCRN import FeatureSparseAGCRN
-# --------------------------------------------------
+from experiments.madrid_554.madrid_loader import MadridDataset
+from model.DynamicSparseACGRN.DynamicSparseAGCRN import DynamicSparseAGCRN
 
 torch.manual_seed(42)
 torch.set_num_threads(4)
@@ -19,12 +16,7 @@ if not torch.cuda.is_available():
     raise RuntimeError("GPU not available")
 
 device = torch.device("cuda")
-# Original experiment output folder:
-# save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/feature_sparse_agcrn_64x2"
-
-# Keep the new results separate from the original experiment.
-save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/feature_sparse_agcrn_scale05_64x2"
-# --------------------------------------------------
+save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/dynamic_sparse_agcrn_64x2"
 save_dir.mkdir(parents=True, exist_ok=True)
 
 data_dir = Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/processed"
@@ -51,10 +43,9 @@ args = SimpleNamespace(
     default_graph=False,
     embed_dim=10,
     cheb_k=2,
-    node_location_feature_path=str(Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/features/madrid_feature_matrix.pt")
 )
 
-model = FeatureSparseAGCRN(args)
+model = DynamicSparseAGCRN(args)
 
 for p in model.parameters():
     if p.dim() > 1:

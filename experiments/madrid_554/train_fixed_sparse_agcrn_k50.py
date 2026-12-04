@@ -6,7 +6,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from torch.utils.data import DataLoader
 
-from experiments.madrid.full_554.madrid_loader import MadridDataset
+from experiments.madrid_554.madrid_loader import MadridDataset
 from model.FixedSparseAGCRN.FixedSparseAGCRN import FixedSparseAGCRN
 
 torch.manual_seed(42)

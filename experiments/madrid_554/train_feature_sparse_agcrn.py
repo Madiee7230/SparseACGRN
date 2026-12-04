@@ -6,8 +6,8 @@ from pathlib import Path
 from types import SimpleNamespace
 from torch.utils.data import DataLoader
 
-from experiments.madrid.full_554.madrid_loader import MadridDataset
-from model.BaseAGCRN.BaseAGCRN import BaseAGCRN
+from experiments.madrid_554.madrid_loader import MadridDataset
+from model.FeatureSparseAGCRN.FeatureSparseAGCRN import FeatureSparseAGCRN
 
 torch.manual_seed(42)
 torch.set_num_threads(4)
@@ -16,7 +16,7 @@ if not torch.cuda.is_available():
     raise RuntimeError("GPU not available")
 
 device = torch.device("cuda")
-save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/base_agcrn_64x2"
+save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/feature_sparse_agcrn_64x2"
 save_dir.mkdir(parents=True, exist_ok=True)
 
 data_dir = Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/processed"
@@ -42,10 +42,11 @@ args = SimpleNamespace(
     num_layers=2,
     default_graph=False,
     embed_dim=10,
-    cheb_k=2
+    cheb_k=2,
+    node_location_feature_path=str(Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/features/madrid_feature_matrix.pt")
 )
 
-model = BaseAGCRN(args)
+model = FeatureSparseAGCRN(args)
 
 for p in model.parameters():
     if p.dim() > 1:
@@ -68,7 +69,7 @@ def train_epoch():
         x, y = x.to(device), y.to(device)
 
         optimizer.zero_grad()
-        pred = model(x, None)
+        pred, limiting_ks = model(x, None)
         loss = criterion(pred, y)
 
         if not torch.isfinite(loss):
@@ -92,7 +93,7 @@ def evaluate(loader):
     with torch.no_grad():
         for x, y in loader:
             x, y = x.to(device), y.to(device)
-            pred = model(x, None)
+            pred, limiting_ks = model(x, None)
 
             error = (pred - y) * std
             total_abs += error.abs().sum().item()
