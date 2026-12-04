@@ -1,0 +1,8 @@
+{
+  "mean": 367.2837829589844,
+  "std": 395.0249938964844,
+  "num_sensors": 553,
+  "history": 12,
+  "horizon": 12,
+  "interval_minutes": 60
+}
