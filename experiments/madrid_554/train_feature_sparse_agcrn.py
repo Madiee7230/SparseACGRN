@@ -16,10 +16,18 @@ if not torch.cuda.is_available():
     raise RuntimeError("GPU not available")
 
 device = torch.device("cuda")
-save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/feature_sparse_agcrn_64x2"
+# Original path before folder cleanup:
+# save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/feature_sparse_agcrn_64x2"
+# Updated path for Tom's new folder structure.
+save_dir = Path(__file__).resolve().parents[2] / "experiments/results/madrid_full_553/feature_sparse_agcrn_64x2"
+# --------------------------------------------------
 save_dir.mkdir(parents=True, exist_ok=True)
 
-data_dir = Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/processed"
+# Original path before folder cleanup:
+# data_dir = Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/processed"
+# Updated path for Tom's new folder structure.
+data_dir = Path(__file__).resolve().parents[2] / "datasets/madrid_full_554/processed"
+# --------------------------------------------------
 with open(data_dir / "metadata.json") as f:
     std = json.load(f)["std"]
 
@@ -43,7 +51,11 @@ args = SimpleNamespace(
     default_graph=False,
     embed_dim=10,
     cheb_k=2,
-    node_location_feature_path=str(Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/features/madrid_feature_matrix.pt")
+# Original path before folder cleanup:
+#     node_location_feature_path=str(Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/features/madrid_feature_matrix.pt")
+# Updated path for Tom's new folder structure.
+    node_location_feature_path=str(Path(__file__).resolve().parents[2] / "datasets/madrid_full_554/processed/madrid_feature_matrix.pt")
+# --------------------------------------------------
 )
 
 model = FeatureSparseAGCRN(args)

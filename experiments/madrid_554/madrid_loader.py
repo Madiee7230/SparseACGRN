@@ -4,7 +4,12 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset, DataLoader
 
-data_dir = Path(__file__).resolve().parents[3] / "datasets/madrid/full_554/processed"
+# Original path before Tom's repository cleanup:
+# data_dir = Path(__file__).resolve().parents[3] / "datasets/madrid/full_554/processed"
+
+# Use the new Madrid dataset location from the project root.
+data_dir = Path(__file__).resolve().parents[2] / "datasets/madrid_full_554/processed"
+# --------------------------------------------------
 
 
 class MadridDataset(Dataset):

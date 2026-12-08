@@ -4,7 +4,13 @@ import json
 import h5py
 import numpy as np
 
-root = Path(__file__).resolve().parents[3] / "datasets/madrid/full_554"
+# Original path before Tom's folder cleanup:
+# root = Path(__file__).resolve().parents[3] / "datasets/madrid/full_554"
+
+# The script now lives inside the Madrid processed folder.
+# Go up one level to find the Madrid dataset folder.
+root = Path(__file__).resolve().parents[1]
+# --------------------------------------------------
 data_dir = root / "raw"
 save_dir = root / "processed"
 save_dir.mkdir(parents=True, exist_ok=True)

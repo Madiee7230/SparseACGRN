@@ -16,10 +16,18 @@ if not torch.cuda.is_available():
     raise RuntimeError("GPU not available")
 
 device = torch.device("cuda")
-save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/base_agcrn_64x2"
+# Original path before folder cleanup:
+# save_dir = Path(__file__).resolve().parents[4] / "experiments/results/madrid_full_553/base_agcrn_64x2"
+# Updated path for Tom's new folder structure.
+save_dir = Path(__file__).resolve().parents[2] / "experiments/results/madrid_full_553/base_agcrn_64x2"
+# --------------------------------------------------
 save_dir.mkdir(parents=True, exist_ok=True)
 
-data_dir = Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/processed"
+# Original path before folder cleanup:
+# data_dir = Path(__file__).resolve().parents[4] / "datasets/madrid/full_554/processed"
+# Updated path for Tom's new folder structure.
+data_dir = Path(__file__).resolve().parents[2] / "datasets/madrid_full_554/processed"
+# --------------------------------------------------
 with open(data_dir / "metadata.json") as f:
     std = json.load(f)["std"]
 
