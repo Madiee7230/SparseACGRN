@@ -1,0 +1,13 @@
+{
+  "num_nodes": 1391,
+  "total_connections": 1391,
+  "mean_connections": 1.0,
+  "min_connections": 1,
+  "max_connections": 1,
+  "single_connection_nodes": 1391,
+  "sparsity_percent": 99.92810821533203,
+  "mean_raw_k": -21.789363861083984,
+  "mean_safe_k": 0.000100000346719753,
+  "min_safe_k": 0.00010000033944379538,
+  "max_safe_k": 0.000100000346719753
+}

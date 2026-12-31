@@ -1,0 +1,425 @@
+GPU: NVIDIA GeForce RTX 3090
+Configuration: {'max_epochs': 100, 'patience': 20, 'batch_size': 16, 'hidden_units': 64, 'num_layers': 2, 'alpha': 0.2, 'num_nodes': 1391, 'train_samples': 10248, 'val_samples': 3488, 'test_samples': 3493}
+Starting epoch 1/100
+Graph sparsity: 92.56% | Mean connections: 103.50 | Single-connection nodes: 4
+Mean positive k: 0.030556
+Epoch 01/100 | Train loss: 0.2624 | Val MAE: 178.66 | Val RMSE: 345.66 | Val MAPE: 73.62%
+New best validation MAE: 178.66
+Epoch duration: 4.37 minutes
+Checkpoint saved successfully
+Starting epoch 2/100
+Graph sparsity: 98.91% | Mean connections: 15.23 | Single-connection nodes: 40
+Mean positive k: 0.013700
+Epoch 02/100 | Train loss: 0.1304 | Val MAE: 156.71 | Val RMSE: 345.00 | Val MAPE: 61.98%
+New best validation MAE: 156.71
+Epoch duration: 4.35 minutes
+Checkpoint saved successfully
+Starting epoch 3/100
+Graph sparsity: 99.66% | Mean connections: 4.75 | Single-connection nodes: 409
+Mean positive k: 0.008856
+Epoch 03/100 | Train loss: 0.1175 | Val MAE: 134.40 | Val RMSE: 301.06 | Val MAPE: 62.19%
+New best validation MAE: 134.40
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 4/100
+Graph sparsity: 99.85% | Mean connections: 2.15 | Single-connection nodes: 990
+Mean positive k: 0.005178
+Epoch 04/100 | Train loss: 0.1106 | Val MAE: 134.20 | Val RMSE: 315.42 | Val MAPE: 57.42%
+New best validation MAE: 134.20
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 5/100
+Graph sparsity: 99.92% | Mean connections: 1.08 | Single-connection nodes: 1312
+Mean positive k: 0.001980
+Epoch 05/100 | Train loss: 0.1051 | Val MAE: 128.08 | Val RMSE: 297.13 | Val MAPE: 60.70%
+New best validation MAE: 128.08
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 6/100
+Graph sparsity: 99.93% | Mean connections: 1.03 | Single-connection nodes: 1365
+Mean positive k: 0.000784
+Epoch 06/100 | Train loss: 0.1022 | Val MAE: 134.73 | Val RMSE: 305.01 | Val MAPE: 58.91%
+Epoch duration: 4.34 minutes
+Checkpoint saved successfully
+Starting epoch 7/100
+Graph sparsity: 99.93% | Mean connections: 1.01 | Single-connection nodes: 1379
+Mean positive k: 0.000442
+Epoch 07/100 | Train loss: 0.1028 | Val MAE: 135.78 | Val RMSE: 311.49 | Val MAPE: 53.94%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 8/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000298
+Epoch 08/100 | Train loss: 0.1059 | Val MAE: 127.90 | Val RMSE: 292.47 | Val MAPE: 54.01%
+New best validation MAE: 127.90
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 9/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1389
+Mean positive k: 0.000221
+Epoch 09/100 | Train loss: 0.1026 | Val MAE: 127.96 | Val RMSE: 302.99 | Val MAPE: 56.93%
+Epoch duration: 4.34 minutes
+Checkpoint saved successfully
+Starting epoch 10/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000179
+Epoch 10/100 | Train loss: 0.1010 | Val MAE: 126.40 | Val RMSE: 299.18 | Val MAPE: 53.70%
+New best validation MAE: 126.40
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 11/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000151
+Epoch 11/100 | Train loss: 0.0994 | Val MAE: 129.00 | Val RMSE: 296.40 | Val MAPE: 56.51%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 12/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000135
+Epoch 12/100 | Train loss: 0.0980 | Val MAE: 132.59 | Val RMSE: 310.15 | Val MAPE: 54.08%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 13/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000123
+Epoch 13/100 | Train loss: 0.0965 | Val MAE: 123.39 | Val RMSE: 293.30 | Val MAPE: 55.08%
+New best validation MAE: 123.39
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 14/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000116
+Epoch 14/100 | Train loss: 0.0958 | Val MAE: 122.26 | Val RMSE: 285.71 | Val MAPE: 53.94%
+New best validation MAE: 122.26
+Epoch duration: 4.34 minutes
+Checkpoint saved successfully
+Starting epoch 15/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000111
+Epoch 15/100 | Train loss: 0.0951 | Val MAE: 119.95 | Val RMSE: 279.44 | Val MAPE: 54.58%
+New best validation MAE: 119.95
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 16/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000108
+Epoch 16/100 | Train loss: 0.0937 | Val MAE: 124.27 | Val RMSE: 298.96 | Val MAPE: 57.89%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 17/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000105
+Epoch 17/100 | Train loss: 0.0920 | Val MAE: 120.70 | Val RMSE: 279.74 | Val MAPE: 53.15%
+Epoch duration: 4.31 minutes
+Checkpoint saved successfully
+Starting epoch 18/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000104
+Epoch 18/100 | Train loss: 0.0910 | Val MAE: 119.73 | Val RMSE: 286.58 | Val MAPE: 53.33%
+New best validation MAE: 119.73
+Epoch duration: 4.30 minutes
+Checkpoint saved successfully
+Starting epoch 19/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000103
+Epoch 19/100 | Train loss: 0.0912 | Val MAE: 115.76 | Val RMSE: 274.44 | Val MAPE: 53.62%
+New best validation MAE: 115.76
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 20/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1388
+Mean positive k: 0.000102
+Epoch 20/100 | Train loss: 0.0899 | Val MAE: 115.40 | Val RMSE: 273.81 | Val MAPE: 53.30%
+New best validation MAE: 115.40
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 21/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000101
+Epoch 21/100 | Train loss: 0.0895 | Val MAE: 115.49 | Val RMSE: 277.34 | Val MAPE: 53.51%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 22/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000101
+Epoch 22/100 | Train loss: 0.0886 | Val MAE: 117.56 | Val RMSE: 277.07 | Val MAPE: 52.67%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 23/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000101
+Epoch 23/100 | Train loss: 0.0879 | Val MAE: 117.27 | Val RMSE: 284.95 | Val MAPE: 51.51%
+Epoch duration: 4.30 minutes
+Checkpoint saved successfully
+Starting epoch 24/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 24/100 | Train loss: 0.0876 | Val MAE: 117.42 | Val RMSE: 283.71 | Val MAPE: 51.88%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 25/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1389
+Mean positive k: 0.000100
+Epoch 25/100 | Train loss: 0.0871 | Val MAE: 117.97 | Val RMSE: 285.31 | Val MAPE: 51.33%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 26/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 26/100 | Train loss: 0.0870 | Val MAE: 118.73 | Val RMSE: 286.04 | Val MAPE: 52.24%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 27/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 27/100 | Train loss: 0.0863 | Val MAE: 115.50 | Val RMSE: 277.59 | Val MAPE: 50.80%
+Epoch duration: 4.31 minutes
+Checkpoint saved successfully
+Starting epoch 28/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 28/100 | Train loss: 0.0858 | Val MAE: 114.75 | Val RMSE: 277.33 | Val MAPE: 51.28%
+New best validation MAE: 114.75
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 29/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 29/100 | Train loss: 0.0854 | Val MAE: 116.20 | Val RMSE: 281.15 | Val MAPE: 50.37%
+Epoch duration: 4.41 minutes
+Checkpoint saved successfully
+Starting epoch 30/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 30/100 | Train loss: 0.0846 | Val MAE: 116.58 | Val RMSE: 284.93 | Val MAPE: 51.24%
+Epoch duration: 4.31 minutes
+Checkpoint saved successfully
+Starting epoch 31/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 31/100 | Train loss: 0.0841 | Val MAE: 114.05 | Val RMSE: 277.43 | Val MAPE: 50.76%
+New best validation MAE: 114.05
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 32/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 32/100 | Train loss: 0.0848 | Val MAE: 117.21 | Val RMSE: 279.78 | Val MAPE: 50.99%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 33/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 33/100 | Train loss: 0.0849 | Val MAE: 118.95 | Val RMSE: 290.84 | Val MAPE: 52.23%
+Epoch duration: 4.34 minutes
+Checkpoint saved successfully
+Starting epoch 34/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 34/100 | Train loss: 0.0841 | Val MAE: 115.55 | Val RMSE: 282.38 | Val MAPE: 52.60%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 35/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 35/100 | Train loss: 0.0835 | Val MAE: 114.19 | Val RMSE: 278.03 | Val MAPE: 50.67%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 36/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 36/100 | Train loss: 0.0831 | Val MAE: 120.13 | Val RMSE: 290.43 | Val MAPE: 49.92%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 37/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 37/100 | Train loss: 0.0835 | Val MAE: 119.47 | Val RMSE: 300.75 | Val MAPE: 52.62%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 38/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 38/100 | Train loss: 0.0833 | Val MAE: 119.81 | Val RMSE: 280.00 | Val MAPE: 52.14%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 39/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 39/100 | Train loss: 0.0820 | Val MAE: 113.65 | Val RMSE: 275.10 | Val MAPE: 50.20%
+New best validation MAE: 113.65
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 40/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 40/100 | Train loss: 0.0817 | Val MAE: 114.74 | Val RMSE: 277.19 | Val MAPE: 50.87%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 41/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 41/100 | Train loss: 0.0812 | Val MAE: 115.20 | Val RMSE: 279.52 | Val MAPE: 51.23%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 42/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 42/100 | Train loss: 0.0805 | Val MAE: 113.28 | Val RMSE: 286.01 | Val MAPE: 49.42%
+New best validation MAE: 113.28
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 43/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 43/100 | Train loss: 0.0804 | Val MAE: 114.29 | Val RMSE: 280.73 | Val MAPE: 51.12%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 44/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 44/100 | Train loss: 0.0809 | Val MAE: 113.03 | Val RMSE: 271.94 | Val MAPE: 50.41%
+New best validation MAE: 113.03
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 45/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 45/100 | Train loss: 0.0809 | Val MAE: 116.63 | Val RMSE: 280.64 | Val MAPE: 51.14%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 46/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 46/100 | Train loss: 0.0798 | Val MAE: 112.72 | Val RMSE: 272.83 | Val MAPE: 50.11%
+New best validation MAE: 112.72
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 47/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 47/100 | Train loss: 0.0800 | Val MAE: 113.09 | Val RMSE: 278.15 | Val MAPE: 50.30%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 48/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 48/100 | Train loss: 0.0798 | Val MAE: 113.92 | Val RMSE: 275.93 | Val MAPE: 50.28%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Starting epoch 49/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 49/100 | Train loss: 0.0794 | Val MAE: 114.10 | Val RMSE: 281.66 | Val MAPE: 50.65%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 50/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 50/100 | Train loss: 0.0792 | Val MAE: 117.22 | Val RMSE: 288.53 | Val MAPE: 49.92%
+Epoch duration: 4.31 minutes
+Checkpoint saved successfully
+Starting epoch 51/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 51/100 | Train loss: 0.0796 | Val MAE: 117.53 | Val RMSE: 287.20 | Val MAPE: 51.45%
+Epoch duration: 4.31 minutes
+Checkpoint saved successfully
+Starting epoch 52/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 52/100 | Train loss: 0.0791 | Val MAE: 113.36 | Val RMSE: 275.02 | Val MAPE: 51.24%
+Epoch duration: 4.31 minutes
+Checkpoint saved successfully
+Starting epoch 53/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 53/100 | Train loss: 0.0782 | Val MAE: 116.64 | Val RMSE: 286.84 | Val MAPE: 49.24%
+Epoch duration: 4.30 minutes
+Checkpoint saved successfully
+Starting epoch 54/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 54/100 | Train loss: 0.0780 | Val MAE: 114.65 | Val RMSE: 277.98 | Val MAPE: 50.87%
+Epoch duration: 4.30 minutes
+Checkpoint saved successfully
+Starting epoch 55/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 55/100 | Train loss: 0.0791 | Val MAE: 113.31 | Val RMSE: 281.17 | Val MAPE: 50.44%
+Epoch duration: 4.30 minutes
+Checkpoint saved successfully
+Starting epoch 56/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 56/100 | Train loss: 0.0778 | Val MAE: 117.31 | Val RMSE: 289.00 | Val MAPE: 48.75%
+Epoch duration: 4.34 minutes
+Checkpoint saved successfully
+Starting epoch 57/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 57/100 | Train loss: 0.0838 | Val MAE: 113.39 | Val RMSE: 275.68 | Val MAPE: 50.39%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 58/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 58/100 | Train loss: 0.0801 | Val MAE: 119.08 | Val RMSE: 290.71 | Val MAPE: 49.55%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 59/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 59/100 | Train loss: 0.0779 | Val MAE: 113.37 | Val RMSE: 276.46 | Val MAPE: 49.36%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 60/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 60/100 | Train loss: 0.0774 | Val MAE: 113.66 | Val RMSE: 279.72 | Val MAPE: 49.12%
+Epoch duration: 4.32 minutes
+Checkpoint saved successfully
+Starting epoch 61/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 61/100 | Train loss: 0.0769 | Val MAE: 114.51 | Val RMSE: 283.87 | Val MAPE: 49.13%
+Epoch duration: 4.38 minutes
+Checkpoint saved successfully
+Starting epoch 62/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 62/100 | Train loss: 0.0773 | Val MAE: 113.27 | Val RMSE: 277.97 | Val MAPE: 48.94%
+Epoch duration: 4.35 minutes
+Checkpoint saved successfully
+Starting epoch 63/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 63/100 | Train loss: 0.0770 | Val MAE: 113.52 | Val RMSE: 279.66 | Val MAPE: 50.31%
+Epoch duration: 4.34 minutes
+Checkpoint saved successfully
+Starting epoch 64/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1391
+Mean positive k: 0.000100
+Epoch 64/100 | Train loss: 0.0778 | Val MAE: 112.78 | Val RMSE: 277.21 | Val MAPE: 49.24%
+Epoch duration: 4.34 minutes
+Checkpoint saved successfully
+Starting epoch 65/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 65/100 | Train loss: 0.0770 | Val MAE: 114.62 | Val RMSE: 284.55 | Val MAPE: 48.77%
+Epoch duration: 4.35 minutes
+Checkpoint saved successfully
+Starting epoch 66/100
+Graph sparsity: 99.93% | Mean connections: 1.00 | Single-connection nodes: 1390
+Mean positive k: 0.000100
+Epoch 66/100 | Train loss: 0.0757 | Val MAE: 114.31 | Val RMSE: 277.78 | Val MAPE: 50.54%
+Epoch duration: 4.33 minutes
+Checkpoint saved successfully
+Early stopping at epoch 66
+Best model graph sparsity: 99.93%
+
+=== TEST RESULTS ===
+MAE: 116.93
+RMSE: 272.45
+MAPE: 48.5667%
+TRAINING COMPLETED SUCCESSFULLY

@@ -1,0 +1,9 @@
+{
+  "num_nodes": 553,
+  "total_connections": 305809,
+  "mean_connections": 553.0,
+  "min_connections": 553,
+  "max_connections": 553,
+  "single_connection_nodes": 0,
+  "sparsity_percent": 0.0
+}

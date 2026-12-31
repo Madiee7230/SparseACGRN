@@ -36,9 +36,25 @@ def load_location_features(df, pbf_path, radius_m):
 
 # Note that the osm.pbf data can be downloaded from https://download.geofabrik.de/
 if __name__ == "__main__":
-    sensor_location_filepath = r"datasets\largest\ca_8600\raw\sensor_locations.csv"
-    map_data_filepath = r"mapData\california-261108.osm.pbf"
+    import argparse
 
-    lat_lon_dataframe = pd.read_csv(sensor_location_filepath)
-    features = load_location_features(lat_lon_dataframe, map_data_filepath, 500)
-    torch.save(features, 'california_feature_matrix.pt')
+    parser = argparse.ArgumentParser(
+        description="Generate geographical sensor features"
+    )
+
+    parser.add_argument("sensor_locations")
+    parser.add_argument("map_file")
+    parser.add_argument("output_file")
+    parser.add_argument("--radius-m", type=int, default=500)
+
+    args = parser.parse_args()
+
+    sensor_locations = pd.read_csv(args.sensor_locations)
+
+    features = load_location_features(
+        sensor_locations,
+        args.map_file,
+        args.radius_m
+    )
+
+    torch.save(features, args.output_file)

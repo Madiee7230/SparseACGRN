@@ -23,21 +23,20 @@ Contains traffic data for 300 sensors, covering June 2022 to October 2023. This 
 
 The source dataset describes 554 sensors and covers June 2022 to November 2024. The HDF5 files currently used in this project contain 553 sensors, with matching sensor-location records.
 
-# LargeST Dataset
 
-Liu, Xu et al. (2023), LargeST: A Benchmark Dataset for Large-Scale Traffic Forecasting, Advances in Neural Information Processing Systems (NeurIPS).
+# Paris Traffic Dataset
 
-Source: https://www.kaggle.com/datasets/liuxu77/largest
+Historical traffic measurements from the City of Paris for
+2021 and 2022, with 1,391 sensors retained for our experiments.
 
-License: CC BY-NC 4.0
+Source:
+https://parisdata.opendatasoft.com/explore/dataset/comptages-routiers-permanents-historique/
 
-We use two LargeST datasets:
+Data provider: Ville de Paris.
+Data license: https://opendatacommons.org/licenses/odbl/1-0/
 
-## California (ca_8600)
+Road-network information: © OpenStreetMap contributors,
+obtained through Geofabrik.
+https://www.openstreetmap.org/copyright
 
-Contains 8,600 traffic sensors across California, with traffic measurements at five-minute intervals from 2017 to 2021. The dataset includes sensor metadata and a road-network adjacency matrix.
-
-## Greater Bay Area (gba_2352)
-
-Contains 2,352 sensors from California District 4. The GBA data is extracted from the California dataset while preserving the original sensor order, timestamps, and road-network connections.
-
+The final experiments use Madrid and Paris exclusively.

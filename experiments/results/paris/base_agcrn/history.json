@@ -1,0 +1,994 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.2038949431910536,
+    "val_mae": 157.4838484771087,
+    "val_rmse": 336.03973649833597,
+    "val_mape": 76.75062124213909,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.12275098044073836,
+    "val_mae": 132.37805742030037,
+    "val_rmse": 296.94100725165913,
+    "val_mape": 65.28468850707334,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.10826342381820986,
+    "val_mae": 124.04380389080791,
+    "val_rmse": 283.2906804044657,
+    "val_mape": 60.75656517979752,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.09883713583749645,
+    "val_mae": 117.89631430318204,
+    "val_rmse": 268.2213241508282,
+    "val_mape": 55.775002905347264,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.09139898562586402,
+    "val_mae": 118.96036923747836,
+    "val_rmse": 281.5362293726624,
+    "val_mape": 53.817742767178174,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.08611788010163073,
+    "val_mae": 112.71404149957996,
+    "val_rmse": 263.4613497869574,
+    "val_mape": 51.24323530207994,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.08120132487004254,
+    "val_mae": 106.50559440947725,
+    "val_rmse": 245.24490880647804,
+    "val_mape": 53.000843873101964,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.07799525930566921,
+    "val_mae": 100.86037596796737,
+    "val_rmse": 231.97626047772076,
+    "val_mape": 51.96209289607687,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.07566521296851865,
+    "val_mae": 98.15703966006303,
+    "val_rmse": 227.33422677674378,
+    "val_mape": 50.925126167580835,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.07283561704386678,
+    "val_mae": 103.7257248444034,
+    "val_rmse": 241.9693345625713,
+    "val_mape": 50.67658726569663,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.07109370403696655,
+    "val_mae": 101.86007924869435,
+    "val_rmse": 236.4011750170788,
+    "val_mape": 48.51562098034686,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.07021940129181131,
+    "val_mae": 99.1521462681577,
+    "val_rmse": 229.91062769179646,
+    "val_mape": 46.357253768016264,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.06877612412958674,
+    "val_mae": 102.79438168490627,
+    "val_rmse": 242.91394108422332,
+    "val_mape": 47.12138427799438,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.06743725882385082,
+    "val_mae": 94.94376190591241,
+    "val_rmse": 218.394447095482,
+    "val_mape": 48.03938058444321,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.06661223258791842,
+    "val_mae": 98.12210870347522,
+    "val_rmse": 229.19757433013947,
+    "val_mape": 48.62572847792463,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.06578935625826628,
+    "val_mae": 93.75737099220764,
+    "val_rmse": 218.04627014404014,
+    "val_mape": 45.77238399760806,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.06534421308784955,
+    "val_mae": 95.1827465264824,
+    "val_rmse": 222.1425786325975,
+    "val_mape": 47.45333091659314,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.06415782709620162,
+    "val_mae": 96.46724611650033,
+    "val_rmse": 220.89411572430262,
+    "val_mape": 47.626161421104186,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.0634945382517196,
+    "val_mae": 95.90307111013001,
+    "val_rmse": 223.84961222699025,
+    "val_mape": 46.81923506977416,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.06326148793066488,
+    "val_mae": 94.14253202347162,
+    "val_rmse": 215.62154490621705,
+    "val_mape": 46.934208003322745,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.06197048025474188,
+    "val_mae": 94.33728858986275,
+    "val_rmse": 219.91503732750917,
+    "val_mape": 45.05697560000907,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.06148871436243529,
+    "val_mae": 99.25309913882755,
+    "val_rmse": 233.9510250119936,
+    "val_mape": 45.19479062959516,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 23,
+    "train_loss": 0.06098653190599839,
+    "val_mae": 93.53938570369101,
+    "val_rmse": 218.24702410017653,
+    "val_mape": 44.479526131892776,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.060874709267756316,
+    "val_mae": 97.62221254959327,
+    "val_rmse": 228.12868825985612,
+    "val_mape": 44.542384561169726,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 25,
+    "train_loss": 0.06008657613561966,
+    "val_mae": 92.69170025283228,
+    "val_rmse": 215.73585270606094,
+    "val_mape": 44.95571462079085,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 26,
+    "train_loss": 0.05957937872542691,
+    "val_mae": 94.3857171970072,
+    "val_rmse": 222.82603807532192,
+    "val_mape": 45.37803865223775,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 27,
+    "train_loss": 0.05915088860513451,
+    "val_mae": 96.50977262127111,
+    "val_rmse": 224.9869290923816,
+    "val_mape": 44.3245420354325,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 28,
+    "train_loss": 0.05901626565641615,
+    "val_mae": 96.26392408368557,
+    "val_rmse": 222.5294092536943,
+    "val_mape": 45.605899030481524,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 29,
+    "train_loss": 0.058766325120257944,
+    "val_mae": 91.99084756665435,
+    "val_rmse": 216.48457505925694,
+    "val_mape": 46.24845009795852,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 30,
+    "train_loss": 0.05820447718496082,
+    "val_mae": 94.12991308815245,
+    "val_rmse": 219.64154103982474,
+    "val_mape": 44.135454820195704,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 31,
+    "train_loss": 0.05757331566977662,
+    "val_mae": 96.67389992895845,
+    "val_rmse": 223.42607157294898,
+    "val_mape": 44.46221582795996,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 32,
+    "train_loss": 0.0575955367650533,
+    "val_mae": 96.63275004179356,
+    "val_rmse": 227.3866574258618,
+    "val_mape": 44.664128854209714,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 33,
+    "train_loss": 0.05737080205010309,
+    "val_mae": 92.45778775354135,
+    "val_rmse": 217.94542083762784,
+    "val_mape": 43.99663489608947,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 34,
+    "train_loss": 0.05675424450822492,
+    "val_mae": 93.81563823118847,
+    "val_rmse": 220.76088142327464,
+    "val_mape": 44.01477695091445,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 35,
+    "train_loss": 0.05646375127709646,
+    "val_mae": 90.58062094126001,
+    "val_rmse": 214.27338112900125,
+    "val_mape": 44.53107724029502,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 36,
+    "train_loss": 0.05639732513254256,
+    "val_mae": 95.20858147478295,
+    "val_rmse": 222.47832925290274,
+    "val_mape": 43.88463912184662,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 37,
+    "train_loss": 0.055616729800814724,
+    "val_mae": 94.60735364450352,
+    "val_rmse": 221.84468016945385,
+    "val_mape": 44.4140153826401,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 38,
+    "train_loss": 0.055814259855766324,
+    "val_mae": 93.62778808818996,
+    "val_rmse": 220.18348993332614,
+    "val_mape": 45.14931026045335,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 39,
+    "train_loss": 0.05573919456404973,
+    "val_mae": 95.47658106840248,
+    "val_rmse": 226.29041710114544,
+    "val_mape": 44.80295811631911,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 40,
+    "train_loss": 0.05546417843892681,
+    "val_mae": 91.96291112257954,
+    "val_rmse": 216.48049177478785,
+    "val_mape": 44.207241708626846,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 41,
+    "train_loss": 0.054922469304729556,
+    "val_mae": 95.13505435263801,
+    "val_rmse": 221.26810461082238,
+    "val_mape": 42.875488852269754,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 42,
+    "train_loss": 0.054953145035669296,
+    "val_mae": 87.68081428712492,
+    "val_rmse": 206.96801784526622,
+    "val_mape": 43.73623872794363,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 43,
+    "train_loss": 0.05452472091709766,
+    "val_mae": 90.62068693456764,
+    "val_rmse": 212.8327960079485,
+    "val_mape": 44.22670526547596,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 44,
+    "train_loss": 0.05421182441770887,
+    "val_mae": 89.79715307818202,
+    "val_rmse": 211.55345625037785,
+    "val_mape": 44.504074696679425,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 45,
+    "train_loss": 0.05414867475549754,
+    "val_mae": 90.46191417358449,
+    "val_rmse": 211.39965642243612,
+    "val_mape": 43.70810551393788,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 46,
+    "train_loss": 0.05381295022962668,
+    "val_mae": 91.7081473132218,
+    "val_rmse": 216.90384494918308,
+    "val_mape": 44.27008624385133,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 47,
+    "train_loss": 0.054199369510695,
+    "val_mae": 92.79154152359062,
+    "val_rmse": 217.88273750908286,
+    "val_mape": 43.78504901332837,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 48,
+    "train_loss": 0.05371204692854741,
+    "val_mae": 90.81395103190327,
+    "val_rmse": 212.96243471814165,
+    "val_mape": 43.43450716332021,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 49,
+    "train_loss": 0.053163927648400985,
+    "val_mae": 93.92704830840376,
+    "val_rmse": 222.5704525577931,
+    "val_mape": 44.492637789218115,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 50,
+    "train_loss": 0.0533857470730933,
+    "val_mae": 94.67262588190415,
+    "val_rmse": 224.3334276327699,
+    "val_mape": 43.237335969374165,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 51,
+    "train_loss": 0.0528253775653189,
+    "val_mae": 92.25733846526242,
+    "val_rmse": 214.74608426935956,
+    "val_mape": 44.39771803109013,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 52,
+    "train_loss": 0.052981376465428276,
+    "val_mae": 93.85329194070087,
+    "val_rmse": 220.15127853227114,
+    "val_mape": 43.879861629759766,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 53,
+    "train_loss": 0.05235928706242654,
+    "val_mae": 92.27100064513651,
+    "val_rmse": 217.8300612376321,
+    "val_mape": 43.91059897172143,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 54,
+    "train_loss": 0.05271400350796444,
+    "val_mae": 95.18206663079073,
+    "val_rmse": 221.7568052471605,
+    "val_mape": 43.667657860081185,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 55,
+    "train_loss": 0.05233997841452207,
+    "val_mae": 93.60424591436056,
+    "val_rmse": 220.1338403119511,
+    "val_mape": 45.362695680352715,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 56,
+    "train_loss": 0.05211702247927631,
+    "val_mae": 93.60209078851918,
+    "val_rmse": 218.8899578485514,
+    "val_mape": 44.77556976413044,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 57,
+    "train_loss": 0.051921072961083,
+    "val_mae": 90.4549489991005,
+    "val_rmse": 211.57807000518255,
+    "val_mape": 42.87567028870766,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 58,
+    "train_loss": 0.05193509445643573,
+    "val_mae": 92.98719533844981,
+    "val_rmse": 218.95661654439283,
+    "val_mape": 44.02499252050677,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 59,
+    "train_loss": 0.051553756947089205,
+    "val_mae": 90.65989192050189,
+    "val_rmse": 211.1942578773539,
+    "val_mape": 43.39887143017849,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 60,
+    "train_loss": 0.05224796039969187,
+    "val_mae": 92.44136451623166,
+    "val_rmse": 215.4039050627278,
+    "val_mape": 42.68462998083046,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 61,
+    "train_loss": 0.05120709464603206,
+    "val_mae": 91.65673646916596,
+    "val_rmse": 216.01819702624215,
+    "val_mape": 44.1403671493769,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  },
+  {
+    "epoch": 62,
+    "train_loss": 0.05122107383412286,
+    "val_mae": 91.23309531137778,
+    "val_rmse": 212.21017573380405,
+    "val_mape": 43.74491354736357,
+    "graph": {
+      "num_nodes": 1391,
+      "total_connections": 1934881,
+      "mean_connections": 1391.0,
+      "min_connections": 1391,
+      "max_connections": 1391,
+      "single_connection_nodes": 0,
+      "sparsity_percent": 0.0
+    }
+  }
+]

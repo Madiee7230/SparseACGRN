@@ -1,0 +1,31 @@
+{
+  "mae": 116.93234824556687,
+  "rmse": 272.45073005840055,
+  "mape": 48.566709284039625,
+  "epochs_completed": 66,
+  "graph": {
+    "num_nodes": 1391,
+    "total_connections": 1391,
+    "mean_connections": 1.0,
+    "min_connections": 1,
+    "max_connections": 1,
+    "single_connection_nodes": 1391,
+    "sparsity_percent": 99.92810821533203,
+    "mean_raw_k": -21.789363861083984,
+    "mean_safe_k": 0.000100000346719753,
+    "min_safe_k": 0.00010000033944379538,
+    "max_safe_k": 0.000100000346719753
+  },
+  "config": {
+    "max_epochs": 100,
+    "patience": 20,
+    "batch_size": 16,
+    "hidden_units": 64,
+    "num_layers": 2,
+    "alpha": 0.2,
+    "num_nodes": 1391,
+    "train_samples": 10248,
+    "val_samples": 3488,
+    "test_samples": 3493
+  }
+}
