@@ -1,0 +1,4 @@
+datasets/paris/raw/ile-de-france.osm.pbf filter=lfs diff=lfs merge=lfs -text
+datasets/paris/raw/paris_traffic_2021.zip filter=lfs diff=lfs merge=lfs -text
+datasets/paris/raw/paris_traffic_2022.zip filter=lfs diff=lfs merge=lfs -text
+datasets/paris/processed/traffic_normalized.npy filter=lfs diff=lfs merge=lfs -text

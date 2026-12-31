@@ -1,0 +1,12 @@
+{
+  "features": [
+    "intersection_density",
+    "street_density"
+  ],
+  "num_sensors": 1391,
+  "radius_m": 500,
+  "map_file": "ile-de-france.osm.pbf",
+  "map_sha256": "1e56913191139055e9affe3872211a80fb5ed5810e5110da8686e95925b75be8",
+  "source": "Geofabrik OpenStreetMap Ile-de-France",
+  "method": "Existing LocationFeatureLoader"
+}

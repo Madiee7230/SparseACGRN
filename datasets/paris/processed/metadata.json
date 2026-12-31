@@ -1,0 +1,21 @@
+{
+  "num_sensors": 1391,
+  "num_timesteps": 17520,
+  "history": 12,
+  "horizon": 12,
+  "interval_minutes": 60,
+  "mean": 616.1380241711682,
+  "std": 1049.068538370267,
+  "train_samples": 10248,
+  "val_samples": 3488,
+  "test_samples": 3493,
+  "train_coverage": 0.9576605887817641,
+  "validation_coverage": 0.9128396754741013,
+  "test_coverage": 0.8635670356400736,
+  "missing_count": 1708903,
+  "duplicate_observation_cells": 0,
+  "minimum_training_coverage": 0.9,
+  "missing_policy": "Training mean imputation and target masking",
+  "duplicate_policy": "Average valid readings for identical road ID and hourly timestamp",
+  "zero_policy": "Preserve observed zeros"
+}
